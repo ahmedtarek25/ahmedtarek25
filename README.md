@@ -50,11 +50,11 @@ I enjoy working across the full stack, designing backend architectures, building
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Vibe-Match** | Mood-based music recommendation application that matches songs to your feelings and personality. | React, Node.js, Express, Gemini API, iTunes API |
-| **Noted** | Full-stack note-taking application with authentication, refresh tokens, and team collaboration features. | MongoDB, Express, React, Node.js |
-| **JAM Hospital Management** | Desktop hospital management system with role-based access and multiple management modules. | Java, Swing, OOP, Serialization |
-| **GPA Calculator** | A simple and intuitive GPA calculator with persistent local storage. | React, JavaScript, Vite |
-
+| **[Vibe-Match](https://vibe-match-yq7q.vercel.app/)** | Mood-based music recommendation app that matches songs to your feelings and personality. | React, Node.js, Express, Gemini API, iTunes API |
+| **[Noted](https://noted-red.vercel.app/)** | Full-stack note-taking application featuring authentication, refresh tokens, and team collaboration. | MongoDB, Express, React, Node.js |
+| **[Hospital Management System](https://github.com/ahmedtarek25/hospital-system)** | Desktop hospital management system with role-based access and multiple management modules. | Java, Swing, OOP, Serialization |
+| **[Node.js Authentication module](https://github.com/ahmedtarek25/authentication-module)** | Simple, easy and lightweight Node.js auth module. | MongoDB, Node,js |
+| **[GPA Calculator](https://gpacalculator-five.vercel.app/)** | Simple and intuitive GPA calculator with persistent local storage. | React, JavaScript, Vite |
 ---
 
 ### 📊 GitHub Statistics
@@ -76,10 +76,10 @@ I enjoy working across the full stack, designing backend architectures, building
   <a href="https://github.com/ahmedtarek25">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/ahmed-tarek-927296292/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR-EMAIL">
+  <a href="mailto:ahmed.tarek3710@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
