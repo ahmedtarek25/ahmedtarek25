@@ -1,16 +1,15 @@
 
 # Hey, I'm Ahmed Tarek 👋
 
-### Computer & Communication Engineering Student | Full-Stack Developer
+### Computer & Communication Engineering Student | Software Developer
 
 I'm a third-year Computer & Communication Engineering student at **Alexandria University**, passionate about building practical software solutions and exploring modern web technologies.
 
 I enjoy working across the full stack, designing backend architectures, building interactive user interfaces, and turning ideas into functional applications.
 
 - 🎓 Studying Computer & Communication Engineering at Alexandria University.
-- 💻 Focused on Full-Stack Development (MERN Stack).
+- 🔧 Focus: Node.js, Express, REST APIs, authentication
 - 🚀 Interested in Backend Engineering, Software Architecture, and APIs.
-- 🌱 Currently improving my skills in React, Node.js, and modern web development.
 - 📍 Based in Alexandria, Egypt.
 
 ---
@@ -58,13 +57,6 @@ I enjoy working across the full stack, designing backend architectures, building
 ---
 
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedtarek25&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 ### 📫 Connect With Me
 
