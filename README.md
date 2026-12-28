@@ -57,11 +57,12 @@ I enjoy working across the full stack, designing backend architectures, building
 | **[GPA Calculator](https://gpacalculator-five.vercel.app/)** | Simple and intuitive GPA calculator with persistent local storage. | React, JavaScript, Vite |
 ---
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmedtarek25&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedtarek25&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedtarek25&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedtarek25&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
